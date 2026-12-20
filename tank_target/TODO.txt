@@ -1,6 +1,0 @@
-tank_trainer_top:
-  - ir receiver cutout to 7.2mm
-
-tank_trainer_body:
-  - ensmallen programming header cutout
-  - fix holes for shipping braces
